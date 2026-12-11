@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "d931db06b8a4303f19d37c5d9b8935c5",
+    "content-hash": "6e72080544450f1c5a5bee0098237a6c",
     "packages": [
         {
             "name": "acquia/acquia-cms-starterkit",
@@ -2118,16 +2118,16 @@
         },
         {
             "name": "drupal/core-composer-scaffold",
-            "version": "11.x-dev",
+            "version": "12.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/drupal/core-composer-scaffold.git",
-                "reference": "9d68d40854ac769081ec9b3acfbc20dd11b0f5e0"
+                "reference": "6d1789079712c5f772035b5890a5cc740abbbcc8"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/drupal/core-composer-scaffold/zipball/9d68d40854ac769081ec9b3acfbc20dd11b0f5e0",
-                "reference": "9d68d40854ac769081ec9b3acfbc20dd11b0f5e0",
+                "url": "https://api.github.com/repos/drupal/core-composer-scaffold/zipball/6d1789079712c5f772035b5890a5cc740abbbcc8",
+                "reference": "6d1789079712c5f772035b5890a5cc740abbbcc8",
                 "shasum": ""
             },
             "require": {
@@ -2140,12 +2140,11 @@
             "require-dev": {
                 "composer/composer": "^1.8@stable"
             },
-            "default-branch": true,
             "type": "composer-plugin",
             "extra": {
                 "class": "Drupal\\Composer\\Plugin\\Scaffold\\Plugin",
                 "branch-alias": {
-                    "dev-master": "1.0.x-dev"
+                    "dev-main": "12.x-dev"
                 }
             },
             "autoload": {
@@ -2163,9 +2162,9 @@
                 "drupal"
             ],
             "support": {
-                "source": "https://github.com/drupal/core-composer-scaffold/tree/11.x"
+                "source": "https://github.com/drupal/core-composer-scaffold/tree/12.0.0"
             },
-            "time": "2025-09-08T21:12:54+00:00"
+            "time": "2026-12-06T09:56:06+00:00"
         },
         {
             "name": "drupal/core-recommended",
@@ -13145,5 +13144,5 @@
     "platform-overrides": {
         "php": "8.3"
     },
-    "plugin-api-version": "2.6.0"
+    "plugin-api-version": "2.9.0"
 }
