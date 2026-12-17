@@ -1,0 +1,45 @@
+name: Composer compatibility
+
+on:
+  pull_request:
+  push:
+    branches: [master]
+
+permissions:
+  contents: read
+
+jobs:
+  install:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        php: ['8.3', '8.5']
+        command: [install]
+        include:
+          - php: '8.5'
+            command: update
+    name: PHP ${{ matrix.php }} / composer ${{ matrix.command }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: ${{ matrix.php }}
+          extensions: gd
+          tools: composer
+          coverage: none
+      - name: Install dependencies with plugins enabled
+        run: |
+          composer validate --strict
+          composer ${{ matrix.command }} --no-interaction --no-progress --prefer-dist
+          composer check-platform-reqs
+      - name: Verify Drupal scaffolding, settings and CLI tools
+        run: |
+          test -s docroot/index.php
+          php -l docroot/sites/default/settings.php
+          test -s salt.txt
+          cp salt.txt "$RUNNER_TEMP/salt-before"
+          vendor/bin/drush drupal:hash-salt:init
+          cmp "$RUNNER_TEMP/salt-before" salt.txt
+          vendor/bin/drush status --fields=drupal-version,php-version,drush-version
+          vendor/bin/acms list --no-interaction | grep -F 'acms:install'
