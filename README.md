@@ -23,6 +23,11 @@ To learn more about Acquia Drupal starter kits, please refer to the [documentati
 
 ## Installation
 
+This Drupal 11 template requires PHP 8.3 or later. The lock file installs
+Drush 13. Drush 14 requires PHP 8.4 or later, Drupal 11.3 or later, and a
+version of Acquia Drupal Recommended Settings that supports Drush 14.
+For PHP 8.1 or Drush 12, use the Drupal 10 template below.
+
 Create a new Drupal 11 project using Composer:
 ```
 composer create-project --no-interaction acquia/drupal-recommended-project

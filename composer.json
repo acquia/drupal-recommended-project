@@ -21,7 +21,7 @@
         "drupal/core-composer-scaffold": "^11",
         "drupal/core-recommended": "^11",
         "drupal/mysql57": "^1.0",
-        "drush/drush": "^13",
+        "drush/drush": "^13 || ^14",
         "oomphinc/composer-installers-extender": "^2"
     },
     "require-dev": {
@@ -39,10 +39,8 @@
             "oomphinc/composer-installers-extender": true,
             "php-http/discovery": true,
             "phpstan/extension-installer": true,
+            "symfony/runtime": true,
             "tbachert/spi": true
-        },
-        "platform": {
-            "php": "8.3"
         },
         "sort-packages": true
     },
