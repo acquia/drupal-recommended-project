@@ -100,6 +100,7 @@ drush/sites/.checksums
 
 # PHPUnit
 .phpunit.result.cache
+.phpunit.cache
 
 # Drupal check report.
 drupal-check-report.xml
@@ -117,3 +118,4 @@ oauth_keys/
 
 # env-file
 /.env*
+/.editorconfig

@@ -127,6 +127,9 @@
         ],
         "nuke": [
             "rm -rf docroot vendor composer.lock"
-        ]
+        ],
+        "phpcs": "phpcs --standard=phpcs.xml.dist",
+        "phpstan": "phpstan analyse -c phpstan.neon.dist --memory-limit=256M",
+        "phpunit": "phpunit -c phpunit.xml.dist --do-not-fail-on-empty-test-suite --no-coverage"
     }
 }
